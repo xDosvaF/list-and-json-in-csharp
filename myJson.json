@@ -1,4 +1,10 @@
 [
-  "mundo",
-  "chicharron"
+  {
+    "WorkId": 1,
+    "Description": "Esteban Mauro Antonio Godoy Barrios"
+  },
+  {
+    "WorkId": 2,
+    "Description": "Ethan Santiago Godoy Barrios"
+  }
 ]

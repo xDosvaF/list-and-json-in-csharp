@@ -6,6 +6,7 @@ namespace list_json
     {
         public static readonly string path = "./myJson.json";
         public static List<string> ListString { get; set; } = new List<string>();
+        public static int n1;
 
         public static void Main(string[] args)
         {
@@ -39,17 +40,32 @@ namespace list_json
                     }
                     break;
                 case "delete":
-                    if (!int.TryParse(args[1], out int n1))
+                    if (!int.TryParse(args[1], out n1))
                     {
                         Console.WriteLine("Valor no válido");
+                        break;
                     }
                     if (ListString?.Count < (n1 + 1))
                     {
-                        Console.WriteLine("Ïndice no válido");
+                        Console.WriteLine("Índice no válido");
                         break;
                     }
                     ListString?.RemoveAt(n1);
                     Console.WriteLine("Se ha eliminado correctametne");
+                    break;
+                case "update":
+                    if (!int.TryParse(args[1], out n1))
+                    {
+                        Console.WriteLine("Valor no válido");
+                        break;
+                    }
+                    if (ListString?.Count < (n1 + 1))
+                    {
+                        Console.WriteLine("Índice no válido");
+                        break;
+                    }
+                    ListString[n1] = args[2];
+                    Console.WriteLine("Se ha actualizado correctametne");
                     break;
                 default:
                     Console.WriteLine("Comando no encontrado");

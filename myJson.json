@@ -1,10 +1,23 @@
 [
   {
     "WorkId": 1,
-    "Description": "Esteban Mauro Antonio Godoy Barrios"
+    "Description": "Programar todo el dia",
+    "CreatedAt": "2026-12-24T18:01:03.8445716-06:00",
+    "UpdateAt": "2026-12-24T18:02:21.8008529-06:00",
+    "State": 1
   },
   {
     "WorkId": 2,
-    "Description": "Ethan Santiago Godoy Barrios"
+    "Description": "Preparar mi cena",
+    "CreatedAt": "2026-12-24T18:01:29.9631625-06:00",
+    "UpdateAt": "2026-12-24T18:01:29.9631666-06:00",
+    "State": 0
+  },
+  {
+    "WorkId": 3,
+    "Description": "hacer mis deberes",
+    "CreatedAt": "2026-12-24T18:01:50.0552216-06:00",
+    "UpdateAt": "2026-12-24T18:01:50.0552247-06:00",
+    "State": 0
   }
 ]

@@ -15,7 +15,7 @@ namespace list_json
             ListWork.Add(newWork);
         }
 
-        public static void List()
+        public static void List(string? filter)
         {
             if (ListWork.Count == 0)
             {
@@ -23,10 +23,47 @@ namespace list_json
                 return;
             }
 
+            if (filter != null)
+            {
+                var filterData = ListWork.Where(w => w.FilterState(filter) == true);
+                foreach (var item in filterData)
+                {
+                    item.Show();
+                }
+                return;
+            }
+
             foreach (var item in ListWork)
             {
                 item.Show();
             }
+        }
+
+        public static void Update(int id, string? description)
+        {
+            var filterData = ListWork.FirstOrDefault(w => w.WorkId == id);
+
+            if (filterData == null)
+            {
+                Console.WriteLine("La tarea no existe");
+                return;
+            }
+
+            filterData.Update(description);
+            Console.WriteLine("Se ha actualizado correctametne");
+        }
+
+        public static void ChangeState(int id, string state)
+        {
+            var filterData = ListWork.FirstOrDefault(w => w.WorkId == id);
+
+            if (filterData == null)
+            {
+                Console.WriteLine("La tarea no existe");
+                return;
+            }
+
+            filterData.ChangeState(state);
         }
 
         public static void LoadData(string json)

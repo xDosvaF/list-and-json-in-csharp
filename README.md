@@ -74,3 +74,6 @@ El archivo `myJson.json` se busca en la carpeta desde la que ejecutas el program
 - Agregar un comando para eliminar tareas
 - Validar que `update` y `state` reciban todos sus argumentos
 - Evitar que se agreguen tareas con la descripción vacía
+
+## Url del proyecto
+- https://github.com/xDosvaF/list-and-json-in-csharp
